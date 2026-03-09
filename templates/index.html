@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:#1d1919;
+            padding-top: 60px;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            background: Black;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        textarea {
+            width: 100%;
+            height: 120px;
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        button {
+            margin-top: 14px;
+            padding: 10px 25px;
+            font-size: 16px;
+            background-color: #5900ff;
+            color: black;
+            border: navy;
+            cursor: pointer;
+        }
+
+        .result {
+            margin-top: 19px;
+            font-size: 19px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Fake News Detection</h2>
+
+    <!-- ITHA DHAAN USER TYPE PANRA EDAM -->
+    <form method="POST">
+        <textarea name="news" placeholder="Paste news text here..." required></textarea>
+        <br>
+        <button type="submit">Check News</button>
+    </form>
+
+    {% if result %}
+        <div class="result">{{ result }}</div>
+    {% endif %}
+</div>
+
+</body>
+</html>
